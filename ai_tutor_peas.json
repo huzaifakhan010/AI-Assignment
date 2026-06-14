@@ -1,0 +1,65 @@
+{
+  "system_name": "AI Tutor for Personalized Student Learning Recommendations",
+
+  "peas": {
+    "performance_measures": [
+      "learning_outcome_improvement_rate",
+      "knowledge_retention_score_on_spaced_repetition_quizzes",
+      "personalization_precision_via_blooms_taxonomy_alignment",
+      "student_engagement_rate_session_duration_and_completion",
+      "time_to_mastery_hours_to_reach_80_percent_accuracy"
+    ],
+
+    "environment": "Digital e-learning platform (web/mobile); factors include student prior knowledge, curriculum requirements, learning preferences, engagement levels, and assessment performance.",
+
+    "actuators": [
+      "adaptive_content_delivery_engine",
+      "dynamic_question_generator_mcq_fill_blank_short_answer",
+      "natural_language_response_chat_module",
+      "hint_and_scaffolding_system",
+      "progress_dashboard_and_notification_system"
+    ],
+
+    "sensors": [
+      "response_accuracy_and_timing_tracker",
+      "clickstream_and_navigation_log",
+      "natural_language_input_parser_nlp",
+      "session_metadata_collector_time_device_idle_periods",
+      "error_pattern_analyzer_for_misconception_diagnosis"
+    ]
+  },
+
+  "environment_classification": {
+    "observability": {
+      "choice": "Partially Observable",
+      "justification": "The AI cannot directly observe the student's true cognitive state, motivation, or emotional engagement and must infer them from behavior and performance data."
+    },
+
+    "agents": {
+      "choice": "Multi-agent",
+      "justification": "The system involves the AI Tutor, the student, and optionally a supervising teacher or administrator interacting within the learning environment."
+    },
+
+    "determinism": {
+      "choice": "Stochastic",
+      "justification": "Student performance is unpredictable; the same lesson may produce different outcomes for different students or even for the same student at different times."
+    },
+
+    "episodicity": {
+      "choice": "Sequential",
+      "justification": "Each learning session depends on previous interactions and accumulated knowledge, requiring the system to maintain context over time."
+    },
+
+    "dynamism": {
+      "choice": "Dynamic",
+      "justification": "The student's knowledge, engagement, and learning needs change continuously during the learning process."
+    },
+
+    "continuity": {
+      "choice": "Continuous",
+      "justification": "Measures such as proficiency scores, engagement metrics, and response times are represented as continuous values."
+    }
+  },
+
+  "utility_function": "U = 0.5 * MasteryGain + 0.3 * EngagementScore - 0.2 * FrustrationIndex"
+}
